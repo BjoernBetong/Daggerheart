@@ -11,15 +11,24 @@ Digitale Charakterbögen für unsere Daggerheart-Kampagne **„Wo Sterne sterben
 | Sierra Glücksfall | https://bjoernbetong.github.io/Daggerheart/sierra/ |
 | Alistair Blackwater | https://bjoernbetong.github.io/Daggerheart/alistair/ |
 | Drogo Stolzfuß | https://bjoernbetong.github.io/Daggerheart/drogo/ |
+| Allgemeiner Charakterbogen (alle Klassen) | https://bjoernbetong.github.io/Daggerheart/allgemein/ |
 
 ## Passwort
 
-Jeder Bogen ist **verschlüsselt** und hat ein **eigenes Passwort**. Du bekommst es von deiner Spielleitung.
+Jeder Bogen ist **verschlüsselt** und hat ein **eigenes Passwort** – auch der allgemeine Charakterbogen. Du bekommst es von deiner Spielleitung.
 
 - Beim ersten Öffnen das Passwort eingeben. Mit **„Auf diesem Gerät merken“** fragt der Bogen danach nicht mehr – auch offline nicht.
 - Groß- und Kleinschreibung ist egal, Leerzeichen statt Bindestrichen gehen auch.
 - Auf dem iPhone fragt die installierte App einmal erneut nach dem Passwort, weil sie getrennt von Safari speichert.
 - **Mehr → „Bogen sperren“** vergisst das Passwort auf diesem Gerät (z. B. auf einem fremden Handy). Deine Einträge bleiben erhalten.
+
+## Allgemeiner Charakterbogen
+
+Für neue Figuren, Gastspieler oder zum Ausprobieren: alle neun Klassen, beliebig viele Charaktere in einer App.
+
+- **Charaktere wechseln:** oben über die Auswahl. **Mehr → Charaktere** legt neue an, dupliziert, exportiert, importiert oder löscht sie.
+- **Werte:** Ausweichen, Rüstung, Schwellen, Übung, Angriff, Schaden und erlaubte Karten rechnet der Bogen aus Klasse, Stufe, Ausrüstung und Karten selbst.
+- **Eigene Waffen und Rüstungen:** in jeder Auswahl über „+ Eigene Waffe anlegen …“ – mit Merkmal-Vorlagen (z. B. Gepaart, Schützend, Schwer), deren Werte in die Berechnung einfließen.
 
 ## Installieren
 
