@@ -1,6 +1,6 @@
 // Service Worker für den allgemeinen Charakterbogen – hält ihn offline verfügbar
 const PREFIX = 'dh-allgemein-';
-const CACHE = PREFIX + '8a5325b9d7';
+const CACHE = PREFIX + '969dbd2c60';
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "../fonts/barlow-latin-ext-400-normal.woff2", "../fonts/barlow-latin-400-normal.woff2", "../fonts/barlow-latin-ext-500-normal.woff2", "../fonts/barlow-latin-500-normal.woff2", "../fonts/barlow-latin-ext-600-normal.woff2", "../fonts/barlow-latin-600-normal.woff2", "../fonts/barlow-condensed-latin-ext-500-normal.woff2", "../fonts/barlow-condensed-latin-500-normal.woff2", "../fonts/barlow-condensed-latin-ext-600-normal.woff2", "../fonts/barlow-condensed-latin-600-normal.woff2", "../fonts/barlow-condensed-latin-ext-700-normal.woff2", "../fonts/barlow-condensed-latin-700-normal.woff2", "../fonts/barlow-condensed-latin-ext-800-normal.woff2", "../fonts/barlow-condensed-latin-800-normal.woff2"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));

@@ -1,6 +1,6 @@
 // Service Worker für Alistair Blackwater – hält den Bogen offline verfügbar
 const PREFIX = 'wss-alistair-';
-const CACHE = PREFIX + 'a3539af873';
+const CACHE = PREFIX + '4912781e0c';
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "../fonts/carlito-latin-400-normal.woff2", "../fonts/carlito-latin-400-italic.woff2", "../fonts/carlito-latin-700-normal.woff2", "../fonts/carlito-latin-700-italic.woff2", "../fonts/carlito-latin-ext-400-normal.woff2", "../fonts/carlito-latin-ext-400-italic.woff2", "../fonts/carlito-latin-ext-700-normal.woff2", "../fonts/carlito-latin-ext-700-italic.woff2"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));

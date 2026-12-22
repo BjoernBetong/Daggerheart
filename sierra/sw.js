@@ -1,6 +1,6 @@
 // Service Worker für Sierra Glücksfall – hält den Bogen offline verfügbar
 const PREFIX = 'wss-sierra-';
-const CACHE = PREFIX + '8d204d18e2';
+const CACHE = PREFIX + '2de2420036';
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "../fonts/carlito-latin-400-normal.woff2", "../fonts/carlito-latin-400-italic.woff2", "../fonts/carlito-latin-700-normal.woff2", "../fonts/carlito-latin-700-italic.woff2", "../fonts/carlito-latin-ext-400-normal.woff2", "../fonts/carlito-latin-ext-400-italic.woff2", "../fonts/carlito-latin-ext-700-normal.woff2", "../fonts/carlito-latin-ext-700-italic.woff2"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
